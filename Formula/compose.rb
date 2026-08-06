@@ -2,7 +2,7 @@ class Compose < Formula
   desc "Lightweight native Docker Compose clone for macOS"
   homepage "https://github.com/vikashvikram/compose"
   url "https://github.com/vikashvikram/compose/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  sha256 "7ecc6776e9e95047ad7066cad0961d01682d0678146d90b1632dbbc101514c75"
   license "Apache-2.0"
 
   depends_on "go" => :build
